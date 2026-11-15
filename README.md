@@ -1,4 +1,4 @@
-# GasGuard
+# Gas Guard
 
 An Android app that monitors **carbon monoxide (CO)** and **natural gas (methane)** inside the home. When levels reach a dangerous threshold, it triggers a loud siren, a high-priority notification, and sends a prepared alert to three emergency contacts.
 
@@ -167,7 +167,7 @@ MIT License. See `LICENSE`.
 
 <div dir="rtl">
 
-# حارس الغاز (GasGuard)
+# حارس الغاز (Gas Guard)
 
 تطبيق أندرويد لمراقبة **غاز أول أكسيد الكربون (CO)** و**الغاز الطبيعي (الميثان)** داخل البيت. لو المستوى وصل لحد الخطر، بيشغّل سرينة عالية، وإشعار بأولوية قصوى، وبيبعت تنبيه جاهز لثلاث أرقام طوارئ.
 
